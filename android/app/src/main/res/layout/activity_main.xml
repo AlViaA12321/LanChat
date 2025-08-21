@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:padding="16dp">
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:orientation="vertical">
+
+		<TextView
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:text="LAN Chat Server"
+			android:textSize="24sp"
+			android:textStyle="bold"
+			android:gravity="center"
+			android:layout_marginBottom="24dp" />
+
+		<com.google.android.material.card.MaterialCardView
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginBottom="16dp"
+			app:cardElevation="4dp"
+			app:cardCornerRadius="8dp">
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:padding="16dp">
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="Статус сервера"
+					android:textSize="18sp"
+					android:textStyle="bold"
+					android:layout_marginBottom="8dp" />
+
+				<TextView
+					android:id="@+id/serverStatus"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="Сервер остановлен"
+					android:textSize="16sp"
+					android:layout_marginBottom="16dp" />
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:orientation="horizontal"
+					android:gravity="center">
+
+					<Button
+						android:id="@+id/btnStartServer"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:text="Запустить сервер"
+						android:layout_marginEnd="8dp" />
+
+					<Button
+						android:id="@+id/btnStopServer"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:text="Остановить сервер"
+						android:layout_marginStart="8dp"
+						android:visibility="gone" />
+
+				</LinearLayout>
+
+			</LinearLayout>
+
+		</com.google.android.material.card.MaterialCardView>
+
+		<com.google.android.material.card.MaterialCardView
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginBottom="16dp"
+			app:cardElevation="4dp"
+			app:cardCornerRadius="8dp">
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:padding="16dp">
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="Информация о сервере"
+					android:textSize="18sp"
+					android:textStyle="bold"
+					android:layout_marginBottom="8dp" />
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="URL сервера:"
+					android:textSize="14sp"
+					android:textStyle="bold" />
+
+				<TextView
+					android:id="@+id/serverUrl"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="Недоступно"
+					android:textSize="16sp"
+					android:layout_marginBottom="16dp"
+					android:textColor="@android:color/holo_blue_dark" />
+
+				<Button
+					android:id="@+id/btnOpenChat"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="Открыть чат в браузере"
+					android:enabled="false" />
+
+			</LinearLayout>
+
+		</com.google.android.material.card.MaterialCardView>
+
+		<com.google.android.material.card.MaterialCardView
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginBottom="16dp"
+			app:cardElevation="4dp"
+			app:cardCornerRadius="8dp">
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:padding="16dp">
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="Локальные IP-адреса"
+					android:textSize="18sp"
+					android:textStyle="bold"
+					android:layout_marginBottom="8dp" />
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="Подключитесь к Wi-Fi сети и откройте один из адресов:"
+					android:textSize="14sp"
+					android:layout_marginBottom="8dp" />
+
+				<TextView
+					android:id="@+id/localIps"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="• 192.168.43.1:8080\n• 192.168.42.1:8080\n• 192.168.1.1:8080"
+					android:textSize="16sp"
+					android:fontFamily="monospace"
+					android:background="@android:color/white"
+					android:padding="8dp"
+					android:layout_marginBottom="16dp" />
+
+				<Button
+					android:id="@+id/btnHotspotSettings"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="Открыть настройки точки доступа" />
+
+			</LinearLayout>
+
+		</com.google.android.material.card.MaterialCardView>
+
+		<TextView
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:text="Инструкция:\n1. Нажмите 'Запустить сервер'\n2. Включите точку доступа Wi-Fi\n3. Поделитесь IP-адресом с одногруппниками\n4. Они откроют адрес в браузере и войдут через Gmail"
+			android:textSize="14sp"
+			android:gravity="center"
+			android:layout_marginTop="16dp"
+			android:padding="16dp"
+			android:background="@android:color/holo_blue_light"
+			android:textColor="@android:color/white" />
+
+	</LinearLayout>
+
+</ScrollView>

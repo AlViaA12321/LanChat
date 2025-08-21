@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LAN Chat</title>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<div class="container">
+<h1>LAN Chat</h1>
+<div id="serverInfo" class="server-info"></div>
+
+<div id="authBox" class="card">
+  <div class="row">
+    <input id="emailInput" type="email" placeholder="Ваш Gmail" autocomplete="email" />
+  </div>
+  <div class="row">
+    <input id="passwordInput" type="password" placeholder="Пароль (мин. 6 символов)" autocomplete="new-password" />
+  </div>
+  <div class="row">
+    <button id="loginBtn" type="button">Войти</button>
+  </div>
+  <div class="row hint">При первом входе произойдёт быстрая регистрация.</div>
+  <div class="row error" id="authError" style="display:none"></div>
+  <div class="row ok" id="authOk" style="display:none"></div>
+  </div>
+
+<div id="chatBox" style="display:none">
+  <div id="messages" class="messages"></div>
+
+  <form id="sendForm" class="send-form">
+  <div class="row">
+  <input id="nameInput" type="text" placeholder="Ваше имя" maxlength="64" />
+  </div>
+  <div class="row">
+  <textarea id="textInput" rows="2" placeholder="Сообщение" maxlength="500"></textarea>
+  </div>
+  <div class="row">
+  <input id="imageInput" type="file" accept="image/*" />
+  </div>
+  <div class="row">
+  <button type="submit">Отправить</button>
+  </div>
+  </form>
+</div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
